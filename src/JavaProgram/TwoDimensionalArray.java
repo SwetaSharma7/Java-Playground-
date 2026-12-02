@@ -1,4 +1,4 @@
-package oop;
+package JavaProgram;
 
 public class TwoDimensionalArray {
     public static void main(String arg[]) {
